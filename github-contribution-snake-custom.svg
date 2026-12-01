@@ -36,7 +36,7 @@
 </style>
 
 <defs>
-  <path id="snake-track" d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"/>
+  <path id="snake-track" d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"/>
 
   <radialGradient id="head-grad" cx="0.45" cy="0.5" r="0.6">
     <stop offset="0" stop-color="#D8B4FE"/>
@@ -57,7 +57,7 @@
 
 <!-- CONTADOR -->
 <text x="28" y="20" class="label">
-  <tspan class="strong">1.147</tspan> contribuições no último ano
+  <tspan class="strong">1.150</tspan> contribuições no último ano
 </text>
 
 <!-- MESES -->
@@ -105,8 +105,8 @@
 <rect x="70" y="102" width="10" height="10" rx="2.5" class="level-1">
   <title>2025-12-25: 1 contribuição</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.06409;0.06809;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.07854;0.08254;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="70" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="70" y="130" width="10" height="10" rx="2.5" class="level-0"/>
@@ -176,8 +176,8 @@
 <rect x="196" y="130" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-02-28: 2 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.14601;0.15001;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.18817;0.19217;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="210" y="46" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="210" y="60" width="10" height="10" rx="2.5" class="level-0"/>
@@ -187,8 +187,8 @@
 <rect x="210" y="102" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-03-05: 3 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.15377;0.15777;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.19716;0.20116;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="210" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="210" y="130" width="10" height="10" rx="2.5" class="level-0"/>
@@ -200,8 +200,8 @@
 <rect x="224" y="102" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-03-12: 1 contribuição</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.16303;0.16703;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.19914;0.20314;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="224" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="224" y="130" width="10" height="10" rx="2.5" class="level-0"/>
@@ -214,8 +214,8 @@
 <rect x="238" y="116" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-03-20: 1 contribuição</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.16881;0.17281;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.22156;0.22556;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="238" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="252" y="46" width="10" height="10" rx="2.5" class="level-0"/>
@@ -225,8 +225,8 @@
 <rect x="252" y="88" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-03-25: 1 contribuição</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.17820;0.18220;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.23102;0.23502;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="252" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="252" y="116" width="10" height="10" rx="2.5" class="level-0"/>
@@ -286,8 +286,8 @@
 <rect x="364" y="74" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-05-19: 3 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.25593;0.25993;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.27803;0.28203;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="364" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="364" y="102" width="10" height="10" rx="2.5" class="level-0"/>
@@ -298,15 +298,15 @@
 <rect x="378" y="60" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-05-25: 1 contribuição</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.27684;0.28084;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.29287;0.29687;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="378" y="74" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="378" y="74" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-05-26: 1 contribuição</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.27266;0.27666;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.28795;0.29195;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="378" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="378" y="102" width="10" height="10" rx="2.5" class="level-0"/>
@@ -337,15 +337,15 @@
 <rect x="434" y="46" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-06-21: 3 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.34120;0.34520;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.33703;0.34103;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="434" y="60" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="434" y="60" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-06-22: 1 contribuição</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.33636;0.34036;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.34037;0.34437;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="434" y="74" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="434" y="88" width="10" height="10" rx="2.5" class="level-0"/>
@@ -373,22 +373,22 @@
 <rect x="476" y="88" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-07-15: 7 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.40271;0.40671;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.40392;0.40792;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="476" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="476" y="102" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-07-16: 14 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.40684;0.41084;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.40859;0.41259;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="476" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="476" y="116" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-07-17: 6 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.41120;0.41520;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.41381;0.41781;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="476" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="490" y="46" width="10" height="10" rx="2.5" class="level-0"/>
@@ -396,15 +396,15 @@
 <rect x="490" y="60" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-07-20: 2 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.43670;0.44070;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.43196;0.43596;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="490" y="74" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="490" y="74" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-07-21: 4 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.43189;0.43589;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.42670;0.43070;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="490" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="490" y="102" width="10" height="10" rx="2.5" class="level-0"/>
@@ -412,8 +412,8 @@
 <rect x="490" y="116" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-07-24: 2 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.41988;0.42388;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.41468;0.41868;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="490" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="504" y="46" width="10" height="10" rx="2.5" class="level-0"/>
@@ -423,65 +423,65 @@
 <rect x="504" y="88" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-07-29: 12 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.44441;0.44841;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.44047;0.44447;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="504" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="504" y="102" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-07-30: 30 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.44842;0.45242;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.44482;0.44882;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="504" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="504" y="116" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-07-31: 46 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.45272;0.45672;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.44950;0.45350;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="504" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="504" y="130" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-08-01: 3 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.45753;0.46153;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.45472;0.45872;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="518" y="46" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="518" y="60" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="518" y="60" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-08-03: 31 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.47836;0.48236;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.47734;0.48134;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="518" y="74" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="518" y="74" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-08-04: 19 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.47355;0.47755;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.47211;0.47611;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="518" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="518" y="88" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-08-05: 6 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.46924;0.47324;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.46744;0.47144;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="518" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="518" y="102" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-08-06: 12 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.46524;0.46924;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.46309;0.46709;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="518" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="518" y="116" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-08-07: 5 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.46153;0.46553;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.45907;0.46307;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="518" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="532" y="46" width="10" height="10" rx="2.5" class="level-0"/>
@@ -489,36 +489,36 @@
 <rect x="532" y="60" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-08-10: 24 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.47916;0.48316;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.47821;0.48221;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="532" y="74" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="532" y="74" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-08-11: 14 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.48236;0.48636;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.48168;0.48568;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="532" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="532" y="88" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-08-12: 35 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.48607;0.49007;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.48571;0.48971;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="532" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="532" y="102" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-08-13: 59 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.49007;0.49407;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.49006;0.49406;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="532" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="532" y="116" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-08-14: 6 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.49438;0.49838;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.49473;0.49873;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="532" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="546" y="46" width="10" height="10" rx="2.5" class="level-0"/>
@@ -526,8 +526,8 @@
 <rect x="546" y="60" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-08-17: 5 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.51936;0.52336;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.52186;0.52586;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="546" y="74" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="546" y="88" width="10" height="10" rx="2.5" class="level-0"/>
@@ -535,64 +535,64 @@
 <rect x="546" y="102" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-08-20: 23 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.50694;0.51094;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.50838;0.51238;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="546" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="546" y="116" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-08-21: 42 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.50324;0.50724;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.50436;0.50836;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="546" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="546" y="130" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-08-22: 84 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.49998;0.50398;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.50082;0.50482;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="560" y="46" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="560" y="46" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-08-23: 3 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.52479;0.52879;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.52775;0.53175;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="560" y="60" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="560" y="60" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-08-24: 43 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.52809;0.53209;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.53134;0.53534;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="560" y="74" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="560" y="74" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-08-25: 35 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.53179;0.53579;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.53536;0.53936;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="560" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="560" y="88" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-08-26: 72 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.53572;0.53972;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.53963;0.54363;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="560" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="560" y="102" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-08-27: 9 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.53985;0.54385;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.54411;0.54811;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="560" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="560" y="116" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-08-28: 17 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.54420;0.54820;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.54884;0.55284;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="560" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="574" y="46" width="10" height="10" rx="2.5" class="level-0"/>
@@ -601,51 +601,51 @@
 <rect x="574" y="74" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-09-01: 13 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.56469;0.56869;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.57131;0.57531;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="574" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="574" y="88" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-09-02: 9 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.56057;0.56457;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.56664;0.57064;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="574" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="574" y="102" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-09-03: 15 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.55663;0.56063;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.56229;0.56629;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="574" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="574" y="116" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-09-04: 5 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.55293;0.55693;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.55826;0.56226;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="574" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="574" y="130" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-09-05: 1 contribuição</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.54963;0.55363;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.55473;0.55873;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="588" y="46" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="588" y="60" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="588" y="60" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-09-07: 9 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.57778;0.58178;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.57740;0.58140;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="588" y="74" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="588" y="74" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-09-08: 1 contribuição</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.58148;0.58548;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.58088;0.58488;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="588" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="588" y="102" width="10" height="10" rx="2.5" class="level-0"/>
@@ -657,51 +657,51 @@
 <rect x="602" y="74" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-09-15: 2 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.61439;0.61839;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.61632;0.62032;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="602" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="602" y="88" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-09-16: 2 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.61026;0.61426;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.61184;0.61584;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="602" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="602" y="102" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-09-17: 7 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.60633;0.61033;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.60757;0.61157;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="602" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="602" y="116" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-09-18: 51 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.60263;0.60663;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.60355;0.60755;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="602" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="602" y="130" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-09-19: 20 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.59933;0.60333;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.60002;0.60402;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="616" y="46" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="616" y="60" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="616" y="60" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-09-21: 34 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.62747;0.63147;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.63048;0.63448;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="616" y="74" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="616" y="74" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-09-22: 20 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.63117;0.63517;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.63450;0.63850;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="616" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="616" y="102" width="10" height="10" rx="2.5" class="level-0"/>
@@ -709,8 +709,8 @@
 <rect x="616" y="116" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-09-25: 11 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.64359;0.64759;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.64875;0.65275;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="616" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="630" y="46" width="10" height="10" rx="2.5" class="level-0"/>
@@ -726,29 +726,29 @@
 <rect x="644" y="74" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-10-06: 15 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.68082;0.68482;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.67138;0.67538;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="644" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="644" y="88" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-10-07: 22 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.68483;0.68883;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.67541;0.67941;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="644" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="644" y="102" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-10-08: 28 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.68913;0.69313;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.67976;0.68376;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="644" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="644" y="116" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-10-09: 23 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.69394;0.69794;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.68443;0.68843;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="644" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="658" y="46" width="10" height="10" rx="2.5" class="level-0"/>
@@ -760,8 +760,8 @@
 <rect x="658" y="116" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-10-16: 7 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.69474;0.69874;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.69393;0.69793;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="658" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="672" y="46" width="10" height="10" rx="2.5" class="level-0"/>
@@ -770,59 +770,59 @@
 <rect x="672" y="74" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-10-20: 8 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.72252;0.72652;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.70887;0.71287;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="672" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="672" y="88" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-10-21: 5 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.72645;0.73045;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.71222;0.71622;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="672" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="672" y="102" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-10-22: 24 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.73058;0.73458;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.71629;0.72029;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="672" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="672" y="116" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-10-23: 8 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.73494;0.73894;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.72083;0.72483;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="672" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="672" y="130" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-10-24: 4 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.73970;0.74370;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.72609;0.73009;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="686" y="46" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="686" y="60" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="686" y="60" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-10-26: 3 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.75978;0.76378;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.74885;0.75285;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="686" y="74" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="686" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="686" y="88" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-10-28: 1 contribuição</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.75130;0.75530;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.73895;0.74295;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="686" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="686" y="102" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-10-29: 5 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.74737;0.75137;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.73460;0.73860;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="686" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="686" y="130" width="10" height="10" rx="2.5" class="level-0"/>
@@ -832,8 +832,8 @@
 <rect x="700" y="74" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-11-03: 2 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.77222;0.77622;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.75319;0.75719;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="700" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="700" y="102" width="10" height="10" rx="2.5" class="level-0"/>
@@ -841,15 +841,15 @@
 <rect x="700" y="116" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-11-06: 3 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.78463;0.78863;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.76624;0.77024;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="700" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="700" y="130" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-11-07: 1 contribuição</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.78939;0.79339;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.77146;0.77546;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="714" y="46" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="714" y="60" width="10" height="10" rx="2.5" class="level-0"/>
@@ -864,16 +864,16 @@
 <rect x="728" y="74" width="10" height="10" rx="2.5" class="level-2">
   <title>2026-11-17: 4 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.80701;0.81101;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.79069;0.79469;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="728" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="728" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="728" y="102" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-11-19: 11 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.81383;0.81783;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.79810;0.80210;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="728" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="728" y="130" width="10" height="10" rx="2.5" class="level-0"/>
@@ -882,460 +882,461 @@
 <rect x="742" y="60" width="10" height="10" rx="2.5" class="level-4">
   <title>2026-11-23: 33 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.84316;0.84716;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.83066;0.83466;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="742" y="74" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="742" y="74" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-11-24: 18 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.83881;0.84281;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.82544;0.82944;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="742" y="88" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="742" y="88" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-11-25: 10 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.83468;0.83868;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.82076;0.82476;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="742" y="102" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="742" y="102" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-11-26: 12 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.83075;0.83475;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.81641;0.82041;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="742" y="116" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="742" y="116" width="10" height="10" rx="2.5" class="level-3">
   <title>2026-11-27: 9 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.82704;0.83104;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.81239;0.81639;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="742" y="130" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="742" y="130" width="10" height="10" rx="2.5" class="level-1">
   <title>2026-11-28: 1 contribuição</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.82385;0.82785;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.80897;0.81297;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
 <rect x="756" y="46" width="10" height="10" rx="2.5" class="level-0"/>
 <rect x="756" y="60" width="10" height="10" rx="2.5" class="level-0"/>
-<rect x="756" y="60" width="10" height="10" rx="2.5" class="level-1">
-  <title>2026-11-30: 2 contribuições</title>
+<rect x="756" y="60" width="10" height="10" rx="2.5" class="level-2">
+  <title>2026-11-30: 5 contribuições</title>
   <animate attributeName="opacity" values="1;1;0;0;1"
-    keyTimes="0;0.85167;0.85567;0.965;1"
-    dur="20s" repeatCount="indefinite"/>
+    keyTimes="0;0.83153;0.83553;0.965;1"
+    dur="19s" repeatCount="indefinite"/>
 </rect>
+<rect x="756" y="74" width="10" height="10" rx="2.5" class="level-0"/>
 </g>
 
 <!-- COBRA -->
 <g id="snake" clip-path="url(#grid-area)">
   <g filter="url(#snake-shadow)">
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#6d28d9" stroke-width="1.40"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="112.00 6169.295046394768"
+  stroke-dasharray="112.00 5681.31802226749"
   stroke-dashoffset="112.00">
     <animate attributeName="stroke-dashoffset"
-      values="112;-2972.647523197384;-2972.647523197384"
+      values="112;-2728.659011133745;-2728.659011133745"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#6f2cdb" stroke-width="2.45"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="108.43 6169.295046394768"
+  stroke-dasharray="108.43 5681.31802226749"
   stroke-dashoffset="108.43">
     <animate attributeName="stroke-dashoffset"
-      values="108.4325925925926;-2976.2149306047913;-2976.2149306047913"
+      values="108.4325925925926;-2732.2264185411523;-2732.2264185411523"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#7130dd" stroke-width="2.99"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="104.87 6169.295046394768"
+  stroke-dasharray="104.87 5681.31802226749"
   stroke-dashoffset="104.87">
     <animate attributeName="stroke-dashoffset"
-      values="104.86518518518518;-2979.782338012199;-2979.782338012199"
+      values="104.86518518518518;-2735.79382594856;-2735.79382594856"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#7434df" stroke-width="3.43"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="101.30 6169.295046394768"
+  stroke-dasharray="101.30 5681.31802226749"
   stroke-dashoffset="101.30">
     <animate attributeName="stroke-dashoffset"
-      values="101.29777777777778;-2983.3497454196063;-2983.3497454196063"
+      values="101.29777777777778;-2739.361233355967;-2739.361233355967"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#7637e2" stroke-width="3.82"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="97.73 6169.295046394768"
+  stroke-dasharray="97.73 5681.31802226749"
   stroke-dashoffset="97.73">
     <animate attributeName="stroke-dashoffset"
-      values="97.73037037037037;-2986.9171528270135;-2986.9171528270135"
+      values="97.73037037037037;-2742.9286407633745;-2742.9286407633745"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#783be4" stroke-width="4.16"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="94.16 6169.295046394768"
+  stroke-dasharray="94.16 5681.31802226749"
   stroke-dashoffset="94.16">
     <animate attributeName="stroke-dashoffset"
-      values="94.16296296296296;-2990.484560234421;-2990.484560234421"
+      values="94.16296296296296;-2746.496048170782;-2746.496048170782"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#7a3fe6" stroke-width="4.48"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="90.60 6169.295046394768"
+  stroke-dasharray="90.60 5681.31802226749"
   stroke-dashoffset="90.60">
     <animate attributeName="stroke-dashoffset"
-      values="90.59555555555555;-2994.0519676418285;-2994.0519676418285"
+      values="90.59555555555555;-2750.0634555781894;-2750.0634555781894"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#7d43e8" stroke-width="4.78"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="87.03 6169.295046394768"
+  stroke-dasharray="87.03 5681.31802226749"
   stroke-dashoffset="87.03">
     <animate attributeName="stroke-dashoffset"
-      values="87.02814814814815;-2997.6193750492357;-2997.6193750492357"
+      values="87.02814814814815;-2753.6308629855967;-2753.6308629855967"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#7f47ea" stroke-width="5.06"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="83.46 6169.295046394768"
+  stroke-dasharray="83.46 5681.31802226749"
   stroke-dashoffset="83.46">
     <animate attributeName="stroke-dashoffset"
-      values="83.46074074074073;-3001.1867824566434;-3001.1867824566434"
+      values="83.46074074074073;-2757.1982703930043;-2757.1982703930043"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#814bec" stroke-width="5.33"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="79.89 6169.295046394768"
+  stroke-dasharray="79.89 5681.31802226749"
   stroke-dashoffset="79.89">
     <animate attributeName="stroke-dashoffset"
-      values="79.89333333333335;-3004.7541898640507;-3004.7541898640507"
+      values="79.89333333333335;-2760.7656778004116;-2760.7656778004116"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#834fee" stroke-width="5.59"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="76.33 6169.295046394768"
+  stroke-dasharray="76.33 5681.31802226749"
   stroke-dashoffset="76.33">
     <animate attributeName="stroke-dashoffset"
-      values="76.32592592592593;-3008.3215972714584;-3008.3215972714584"
+      values="76.32592592592593;-2764.3330852078193;-2764.3330852078193"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#8552f1" stroke-width="5.83"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="72.76 6169.295046394768"
+  stroke-dasharray="72.76 5681.31802226749"
   stroke-dashoffset="72.76">
     <animate attributeName="stroke-dashoffset"
-      values="72.75851851851853;-3011.8890046788656;-3011.8890046788656"
+      values="72.75851851851853;-2767.9004926152265;-2767.9004926152265"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#8856f3" stroke-width="6.07"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="69.19 6169.295046394768"
+  stroke-dasharray="69.19 5681.31802226749"
   stroke-dashoffset="69.19">
     <animate attributeName="stroke-dashoffset"
-      values="69.19111111111111;-3015.456412086273;-3015.456412086273"
+      values="69.19111111111111;-2771.467900022634;-2771.467900022634"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#8a5af5" stroke-width="6.30"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="65.62 6169.295046394768"
+  stroke-dasharray="65.62 5681.31802226749"
   stroke-dashoffset="65.62">
     <animate attributeName="stroke-dashoffset"
-      values="65.62370370370371;-3019.0238194936805;-3019.0238194936805"
+      values="65.62370370370371;-2775.0353074300415;-2775.0353074300415"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#8d5df6" stroke-width="6.52"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="62.06 6169.295046394768"
+  stroke-dasharray="62.06 5681.31802226749"
   stroke-dashoffset="62.06">
     <animate attributeName="stroke-dashoffset"
-      values="62.05629629629631;-3022.591226901088;-3022.591226901088"
+      values="62.05629629629631;-2778.6027148374487;-2778.6027148374487"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#9160f7" stroke-width="6.74"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="58.49 6169.295046394768"
+  stroke-dasharray="58.49 5681.31802226749"
   stroke-dashoffset="58.49">
     <animate attributeName="stroke-dashoffset"
-      values="58.48888888888888;-3026.158634308495;-3026.158634308495"
+      values="58.48888888888888;-2782.170122244856;-2782.170122244856"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#9563f7" stroke-width="6.95"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="54.92 6169.295046394768"
+  stroke-dasharray="54.92 5681.31802226749"
   stroke-dashoffset="54.92">
     <animate attributeName="stroke-dashoffset"
-      values="54.92148148148149;-3029.7260417159027;-3029.7260417159027"
+      values="54.92148148148149;-2785.7375296522637;-2785.7375296522637"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#9966f8" stroke-width="7.16"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="51.35 6169.295046394768"
+  stroke-dasharray="51.35 5681.31802226749"
   stroke-dashoffset="51.35">
     <animate attributeName="stroke-dashoffset"
-      values="51.35407407407408;-3033.29344912331;-3033.29344912331"
+      values="51.35407407407408;-2789.304937059671;-2789.304937059671"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#9d69f8" stroke-width="7.36"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="47.79 6169.295046394768"
+  stroke-dasharray="47.79 5681.31802226749"
   stroke-dashoffset="47.79">
     <animate attributeName="stroke-dashoffset"
-      values="47.786666666666676;-3036.8608565307172;-3036.8608565307172"
+      values="47.786666666666676;-2792.872344467078;-2792.872344467078"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#a16cf8" stroke-width="7.56"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="44.22 6169.295046394768"
+  stroke-dasharray="44.22 5681.31802226749"
   stroke-dashoffset="44.22">
     <animate attributeName="stroke-dashoffset"
-      values="44.21925925925926;-3040.428263938125;-3040.428263938125"
+      values="44.21925925925926;-2796.439751874486;-2796.439751874486"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#a56ff9" stroke-width="7.75"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="40.65 6169.295046394768"
+  stroke-dasharray="40.65 5681.31802226749"
   stroke-dashoffset="40.65">
     <animate attributeName="stroke-dashoffset"
-      values="40.65185185185186;-3043.995671345532;-3043.995671345532"
+      values="40.65185185185186;-2800.007159281893;-2800.007159281893"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#a872f9" stroke-width="7.94"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="37.08 6169.295046394768"
+  stroke-dasharray="37.08 5681.31802226749"
   stroke-dashoffset="37.08">
     <animate attributeName="stroke-dashoffset"
-      values="37.08444444444444;-3047.56307875294;-3047.56307875294"
+      values="37.08444444444444;-2803.574566689301;-2803.574566689301"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#ac75fa" stroke-width="8.12"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="33.52 6169.295046394768"
+  stroke-dasharray="33.52 5681.31802226749"
   stroke-dashoffset="33.52">
     <animate attributeName="stroke-dashoffset"
-      values="33.51703703703704;-3051.130486160347;-3051.130486160347"
+      values="33.51703703703704;-2807.141974096708;-2807.141974096708"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#b078fa" stroke-width="8.30"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="29.95 6169.295046394768"
+  stroke-dasharray="29.95 5681.31802226749"
   stroke-dashoffset="29.95">
     <animate attributeName="stroke-dashoffset"
-      values="29.949629629629634;-3054.6978935677544;-3054.6978935677544"
+      values="29.949629629629634;-2810.7093815041153;-2810.7093815041153"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#b47bfb" stroke-width="8.48"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="26.38 6169.295046394768"
+  stroke-dasharray="26.38 5681.31802226749"
   stroke-dashoffset="26.38">
     <animate attributeName="stroke-dashoffset"
-      values="26.382222222222232;-3058.265300975162;-3058.265300975162"
+      values="26.382222222222232;-2814.276788911523;-2814.276788911523"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#b87efb" stroke-width="8.66"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="22.81 6169.295046394768"
+  stroke-dasharray="22.81 5681.31802226749"
   stroke-dashoffset="22.81">
     <animate attributeName="stroke-dashoffset"
-      values="22.814814814814817;-3061.8327083825693;-3061.8327083825693"
+      values="22.814814814814817;-2817.8441963189302;-2817.8441963189302"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#bc81fc" stroke-width="8.83"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="19.25 6169.295046394768"
+  stroke-dasharray="19.25 5681.31802226749"
   stroke-dashoffset="19.25">
     <animate attributeName="stroke-dashoffset"
-      values="19.247407407407415;-3065.4001157899766;-3065.4001157899766"
+      values="19.247407407407415;-2821.4116037263375;-2821.4116037263375"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M-116 65 L26 65 L68 121 L82 93 L96 121 L124 93 L180 121 L194 65 L208 135 L222 93 L250 121 L264 51 L292 107 L306 79 L320 121 L362 65 L376 107 L390 51 L404 107 L418 65 L432 107 L446 51 L460 135 L474 51 L488 135 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 51 L600 135 L614 51 L628 135 L642 51 L656 121 L670 51 L684 135 L698 51 L712 135 L726 79 L740 135 L754 51 L768 79 L910 79" fill="none"
+<path d="M-116 121 L26 121 L40 65 L96 121 L110 79 L124 121 L138 79 L166 107 L194 51 L208 135 L236 79 L250 121 L264 93 L320 121 L362 65 L376 93 L390 65 L418 121 L432 51 L460 135 L474 51 L488 121 L502 65 L516 135 L530 65 L544 135 L558 51 L572 135 L586 65 L600 135 L614 51 L628 121 L642 65 L656 135 L670 79 L684 135 L698 65 L712 135 L726 79 L740 135 L754 65 L768 135 L910 135" fill="none"
   stroke="#c084fc" stroke-width="9.00"
   stroke-linecap="round" stroke-linejoin="round"
-  stroke-dasharray="15.68 6169.295046394768"
+  stroke-dasharray="15.68 5681.31802226749"
   stroke-dashoffset="15.68">
     <animate attributeName="stroke-dashoffset"
-      values="15.680000000000001;-3068.9675231973843;-3068.9675231973843"
+      values="15.680000000000001;-2824.979011133745;-2824.979011133745"
       keyTimes="0;0.9;1" calcMode="linear"
-      dur="20s" repeatCount="indefinite"/>
+      dur="19s" repeatCount="indefinite"/>
 </path>
-<path d="M2.25 2.06 L-2.25 -1.93"
+<path d="M2.25 2.29 L-2.25 -2.87"
   stroke="#4c1d95" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.99668;0.99668" keyTimes="0;0.00299;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.99639;0.99639" keyTimes="0;0.00325;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 -1.93 L-2.25 2.45"
+<path d="M2.25 -2.87 L-2.25 2.47"
   stroke="#4f2098" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.99522;0.99522" keyTimes="0;0.00430;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.99481;0.99481" keyTimes="0;0.00467;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 2.45 L-2.25 -1.53"
+<path d="M2.25 2.47 L-2.25 -2.33"
   stroke="#52239b" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.99376;0.99376" keyTimes="0;0.00562;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.99322;0.99322" keyTimes="0;0.00610;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 -1.53 L-2.25 2.60"
+<path d="M2.25 -2.33 L-2.25 1.84"
   stroke="#55259e" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.99230;0.99230" keyTimes="0;0.00693;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.99164;0.99164" keyTimes="0;0.00752;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 2.60 L-2.25 -1.92"
+<path d="M2.25 1.84 L-2.25 -1.45"
   stroke="#5828a1" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.99084;0.99084" keyTimes="0;0.00824;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.99006;0.99006" keyTimes="0;0.00895;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 -1.92 L-2.25 1.51"
+<path d="M2.25 -1.45 L-2.25 1.75"
   stroke="#5a2aa4" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.98938;0.98938" keyTimes="0;0.00956;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.98847;0.98847" keyTimes="0;0.01038;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 1.51 L-2.25 -1.47"
+<path d="M2.25 1.75 L-2.25 -1.66"
   stroke="#5c2ba7" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.98792;0.98792" keyTimes="0;0.01087;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.98689;0.98689" keyTimes="0;0.01180;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 -1.47 L-2.25 1.24"
+<path d="M2.25 -1.66 L-2.25 1.61"
   stroke="#5e2da9" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.98647;0.98647" keyTimes="0;0.01218;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.98530;0.98530" keyTimes="0;0.01323;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 1.24 L-2.25 -2.10"
+<path d="M2.25 1.61 L-2.25 -1.77"
   stroke="#5f2fac" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.98501;0.98501" keyTimes="0;0.01349;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.98372;0.98372" keyTimes="0;0.01465;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 -2.10 L-2.25 1.76"
+<path d="M2.25 -1.77 L-2.25 1.16"
   stroke="#6030af" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.98355;0.98355" keyTimes="0;0.01481;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.98213;0.98213" keyTimes="0;0.01608;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 1.76 L-2.25 -1.17"
+<path d="M2.25 1.16 L-2.25 -1.24"
   stroke="#6031b2" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.98209;0.98209" keyTimes="0;0.01612;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.98055;0.98055" keyTimes="0;0.01750;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 -1.17 L-2.25 1.21"
+<path d="M2.25 -1.24 L-2.25 1.52"
   stroke="#6132b4" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.98063;0.98063" keyTimes="0;0.01743;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.97897;0.97897" keyTimes="0;0.01893;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 1.21 L-2.25 -1.11"
+<path d="M2.25 1.52 L-2.25 -1.53"
   stroke="#6233b7" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.97917;0.97917" keyTimes="0;0.01875;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.97738;0.97738" keyTimes="0;0.02036;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 -1.11 L-2.25 1.47"
+<path d="M2.25 -1.53 L-2.25 1.13"
   stroke="#6333b9" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.97771;0.97771" keyTimes="0;0.02006;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.97580;0.97580" keyTimes="0;0.02178;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 1.47 L-2.25 -0.96"
+<path d="M2.25 1.13 L-2.25 -0.90"
   stroke="#6332ba" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.97625;0.97625" keyTimes="0;0.02137;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.97421;0.97421" keyTimes="0;0.02321;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 -0.96 L-2.25 0.66"
+<path d="M2.25 -0.90 L-2.25 0.92"
   stroke="#6331bb" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.97479;0.97479" keyTimes="0;0.02268;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.97263;0.97263" keyTimes="0;0.02463;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 0.66 L-2.25 -0.90"
+<path d="M2.25 0.92 L-2.25 -0.68"
   stroke="#6431bd" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.97334;0.97334" keyTimes="0;0.02400;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.97105;0.97105" keyTimes="0;0.02606;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
-<path d="M2.25 -0.90 L-2.25 0.55"
+<path d="M2.25 -0.68 L-2.25 0.59"
   stroke="#6530bf" stroke-width="1.1" stroke-linecap="round" fill="none">
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="linear"
-    keyPoints="0;0;0.97188;0.97188" keyTimes="0;0.02531;0.9;1">
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" calcMode="linear"
+    keyPoints="0;0;0.96946;0.96946" keyTimes="0;0.02748;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
 </path>
@@ -1368,7 +1369,7 @@
   <circle cx="9.3" cy="-0.95" r="0.38" fill="#2E1065" opacity="0.55"/>
   <circle cx="9.3" cy="0.95" r="0.38" fill="#2E1065" opacity="0.55"/>
 
-  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto"
+  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto"
     calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.9;1">
     <mpath xlink:href="#snake-track"/>
   </animateMotion>
